@@ -1,3 +1,6 @@
+// Programmer: [Gael Garcia Guzman]
+// Date:       [3/8/2026]
+// Purpose:    Keep books in memory
 // main.cpp - Entry point for the inventory management application.
 // This file contains the main user interface loop for interacting with the inventory.
 

@@ -1,3 +1,6 @@
+// Programmer: [Gael Garcia Guzman]
+// Date:       [3/8/2026]
+// Purpose:    Keep books in memory
 // Book.h - Defines the Book class.
 // This class represents a single book with a title, author, and price.
 

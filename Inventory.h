@@ -1,3 +1,6 @@
+// Programmer: [Gael Garcia Guzman]
+// Date:       [3/8/2026]
+// Purpose:    Keep books in memory
 // Inventory.h - Defines the Inventory class.
 // This class manages a collection of Book objects using a vector of pointers.
 

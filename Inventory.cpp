@@ -1,3 +1,6 @@
+// Programmer: [Gael Garcia Guzman]
+// Date:       [3/8/2026]
+// Purpose:    Keep books in memory
 // Inventory.cpp - Implements the methods of the Inventory class.
 
 #include "Inventory.h" // The header for this implementation file
